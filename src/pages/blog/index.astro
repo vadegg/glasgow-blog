@@ -69,7 +69,13 @@ const structuredData = [
           </h2>
           <p class="muted" style="line-height: 1.75; max-width: 70ch;">{post.data.description}</p>
           <div class="post-meta">
-            <span>By <a href={`/authors/${post.data.authorSlug}/`}>{post.data.author}</a></span>
+            <span>
+              {post.data.authorType === 'organization' ? (
+                <>By {post.data.author}</>
+              ) : (
+                <>By <a href={`/authors/${post.data.authorSlug}/`}>{post.data.author}</a></>
+              )}
+            </span>
             <span>{new Intl.DateTimeFormat('en', { dateStyle: 'long' }).format(post.data.pubDate)}</span>
           </div>
           <div class="tag-list">

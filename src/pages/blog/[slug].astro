@@ -20,7 +20,8 @@ export async function getStaticPaths() {
 const { post, modified } = Astro.props;
 const { Content, headings } = await render(post);
 const tableOfContents = headings.filter((heading) => heading.depth === 2);
-const author = getAuthor(post.data.authorSlug);
+const isOrgAuthor = post.data.authorType === 'organization';
+const author = post.data.authorSlug ? getAuthor(post.data.authorSlug) : undefined;
 const topic = getTopic(post.data.hub);
 const isHub = Boolean(getTopic(post.data.slug));
 const postUrl = `${SITE.url}/blog/${post.data.slug}/`;
@@ -64,12 +65,18 @@ const structuredData = [
     mainEntityOfPage: postUrl,
     url: postUrl,
     image: `${SITE.url}/og-default.png`,
-    author: {
-      '@type': 'Person',
-      name: author?.name ?? post.data.author,
-      url: author?.url,
-      ...(author?.linkedinUrl ? { sameAs: [author.linkedinUrl] } : {})
-    },
+    author: isOrgAuthor
+      ? {
+          '@type': 'Organization',
+          name: post.data.author,
+          url: SITE.organizationUrl
+        }
+      : {
+          '@type': 'Person',
+          name: author?.name ?? post.data.author,
+          url: author?.url,
+          ...(author?.linkedinUrl ? { sameAs: [author.linkedinUrl] } : {})
+        },
     publisher: {
       '@type': 'Organization',
       name: SITE.organizationName,
@@ -101,9 +108,15 @@ const structuredData = [
         {post.data.title}
       </h1>
       <div class="article-meta">
+        {isOrgAuthor ? (
+        <span>
+          By {post.data.author}
+        </span>
+        ) : (
         <span>
           By <a href={`/authors/${post.data.authorSlug}/`}>{post.data.author}</a>
         </span>
+        )}
         <span>{publishedLabel}</span>
         {modified > post.data.pubDate && (
           <span>Updated {new Intl.DateTimeFormat('en', { dateStyle: 'medium' }).format(modified)}</span>
@@ -125,16 +138,18 @@ const structuredData = [
         <Content />
       </div>
       {isHub && <TopicArticles slug={post.data.slug} />}
-      <section class="panel" style="margin-top: 34px;">
-        <p class="eyebrow">Author</p>
-        <h2 style="margin: 12px 0 10px;">About {author?.name ?? post.data.author}</h2>
-        <p class="muted" style="line-height: 1.7; max-width: 64ch;">
-          {author?.bio ?? `${post.data.author} writes on ${SITE.name}.`}
-        </p>
-        <p style="margin: 18px 0 0;">
-          <a class="text-link" href={`/authors/${post.data.authorSlug}/`}>View author page</a>
-        </p>
-      </section>
+      {!isOrgAuthor && (
+        <section class="panel" style="margin-top: 34px;">
+          <p class="eyebrow">Author</p>
+          <h2 style="margin: 12px 0 10px;">About {author?.name ?? post.data.author}</h2>
+          <p class="muted" style="line-height: 1.7; max-width: 64ch;">
+            {author?.bio ?? `${post.data.author} writes on ${SITE.name}.`}
+          </p>
+          <p style="margin: 18px 0 0;">
+            <a class="text-link" href={`/authors/${post.data.authorSlug}/`}>View author page</a>
+          </p>
+        </section>
+      )}
     </article>
   </main>
 </BaseLayout>

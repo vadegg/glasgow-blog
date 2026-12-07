@@ -24,7 +24,8 @@ const blog = defineCollection({
     updatedDate: z.coerce.date().optional(),
     readingTime: z.number().int().positive().optional(),
     author: z.string(),
-    authorSlug: z.string(),
+    authorSlug: z.string().optional(),
+    authorType: z.enum(['person', 'organization']).optional(),
     category: z.string().default('Blog'),
     tags: z.array(z.string()).default([])
   })
