@@ -1,0 +1,18 @@
+product,confirmed_status,entity,basis,source_url
+Framagenda,non-us,Framasoft,Public legal notices identify the provider as a French association based in Lyon,https://framasoft.org/fr/legals/
+Stitch Labs,us,Stitch Labs,Supplier filing identifies Delaware incorporation and its California address,https://www.sec.gov/Archives/edgar/data/1543147/000154314712000001/primary_doc.xml
+TokBox,us,TokBox Inc.,Contemporaneous acquisition statement identifies TokBox as San Francisco-based,https://www.vonage.com/about-us/newsroom/press-releases/Vonage-Business-Drives-Strong-Second-Quarter-Revenue-Growth-TokBox-Acquisition-Accelerates-Growth-and-Broadens-Platform-with-Leading-Global-Video-API-Offering-08-01-2018/0eaa784f-3aa5-4f66-bf14-4a659175fcc9/
+Zoho Payroll,mixed,Zoho Corporation regional entities,Customer location changes the listed contracting entity and the product was unavailable to the Egyptian evaluator; no episode-specific contract,https://www.zoho.com/legal/zoho-contracting-entities.html
+Brevo,mixed,Brevo SAS and Brevo Inc.,French parent and a US subsidiary with the buyer's applicable entity unresolved,https://www.dataprivacyframework.gov/participant/10010
+Sentry,us,"Functional Software, Inc.",Supplier states US tax residence and San Francisco registered office in relevant calendar year,https://docs.sentry.io/pdfs/India_no_pe_undertaking_cy25.pdf
+Metabase,us,"Metabase, Inc.",Supplier hosting terms and published US tax form identify the entity and its US location,https://www.metabase.com/files/2024_W9_signed.pdf
+n8n Cloud,non-us,n8n GmbH,Self-serve agreement identifies a Germany-registered cloud provider,https://n8n.io/legal/self-serve-terms/2026-07/
+ZITADEL Cloud,non-us,CAOS AG,Cloud self-service agreement identifies St Gallen Switzerland as supplier headquarters; US enterprise orders differ,https://zitadel.com/docs/legal/terms-of-service
+PostHog,us,"PostHog, Inc.",Public DPA and the provider privacy policy identify the US service entity and San Francisco address,https://posthog.com/privacy
+Plausible Cloud,non-us,Plausible Insights OÜ,Provider imprint identifies its registered Estonian company,https://plausible.io/imprint
+Freshdesk,us,Freshworks Inc.,Public filing identifies Delaware incorporation and principal offices in California,https://www.sec.gov/Archives/edgar/data/1544522/000162828021019055/freshworks424b4.htm
+Teamwork,non-us,Teamwork.com,Supplier press release locates the SaaS operating headquarters in Cork Ireland; individual agreement not verified,https://www.teamwork.com/files/Teamwork_Press_Release.pdf
+Proton Mail,non-us,Proton AG,Provider identifies its Swiss operating entity and global headquarters,https://proton.me/support/who-owns-protonmail
+Zoho CRM,mixed,Zoho Corporation regional entities,Customer location changes the listed contracting entity and reviewer counterparties were unstated,https://www.zoho.com/legal/zoho-contracting-entities.html
+Odoo,mixed,Odoo SA and affiliates,Terms cover both cloud and self-hosted enterprise delivery; no contracting affiliate is named in reviews,https://www.odoo.com/documentation/user/14.0/odoo_enterprise_agreement.pdf
+DeepSeek,non-us,"Hangzhou DeepSeek Artificial Intelligence Co., Ltd.",The April 2025 service terms identify the China-based owner and operator under PRC law; earlier terms named two mainland Chinese entities,https://cdn.deepseek.com/policies/ko-KR/deepseek-terms-of-use.html

@@ -1,0 +1,56 @@
+metric_id,label,value,denominator,units,filter_or_source
+screened,Individually adjudicated candidates,1355,,entries,count of all observations.csv rows
+buyer_sample,Eligible buyer entries,311,1355.0,entries,"disposition in hesitation, evaluation, adoption"
+community_screened,Public reviews and discussion entries screened,1348,,entries,"source_type in public discussion, standalone review"
+community_sample,Eligible public reviews and discussion entries,305,1348.0,entries,"eligible AND source_type in public discussion, standalone review"
+sample_min,Planned minimum,300,,entries,pre-collection method
+sample_max,Planned maximum,500,,entries,pre-collection method
+sample_gap,Public reviews and threads short of the planned minimum,0,300.0,entries,"max(0, sample_min minus community_sample)"
+start_date,Start of inclusion window,2019-01-01,,date,pre-collection method
+end_date,End of inclusion window,2026-12-02,,date,pre-collection method
+candidate_stack,Unique Stack Exchange API candidates,890,,entries,distinct returned Stack Exchange records before coding
+candidate_github,Unique GitHub API issue candidates,116,,entries,distinct returned GitHub issue IDs before coding
+same_id_hits,Repeated query appearances removed,309,,entries,returned API hits minus unique source item IDs
+screened_stack_exchange,Stack Exchange entries screened,624,1355.0,entries,source = Stack Exchange
+eligible_stack_exchange,Stack Exchange buyer entries,129,311.0,entries,eligible AND source = Stack Exchange
+screened_github,GitHub entries screened,119,1355.0,entries,source = GitHub
+eligible_github,GitHub buyer entries,4,311.0,entries,eligible AND source = GitHub
+screened_sourceforge,SourceForge entries screened,605,1355.0,entries,source = SourceForge
+eligible_sourceforge,SourceForge buyer entries,172,311.0,entries,eligible AND source = SourceForge
+screened_direct_buyer_statements,Direct buyer statements entries screened,7,1355.0,entries,source = Direct buyer statements
+eligible_direct_buyer_statements,Direct buyer statements buyer entries,6,311.0,entries,eligible AND source = Direct buyer statements
+outcome_hesitation,Hesitation,102,1355.0,entries,disposition = hesitation
+outcome_evaluation,Evaluation,50,1355.0,entries,disposition = evaluation
+outcome_adoption,Adoption,159,1355.0,entries,disposition = adoption
+outcome_post_purchase_only,Post purchase only,419,1355.0,entries,disposition = post_purchase_only
+outcome_uncertain,Uncertain,241,1355.0,entries,disposition = uncertain
+outcome_excluded,Excluded,384,1355.0,entries,disposition = excluded
+outcome_duplicate,Duplicate,0,1355.0,entries,disposition = duplicate
+buyer_us,Us buyer,7,311.0,entries,eligible AND buyer_location = us
+buyer_non_us,Non-Us buyer,6,311.0,entries,eligible AND buyer_location = non-us
+buyer_unknown,Unknown buyer,298,311.0,entries,eligible AND buyer_location = unknown
+supplier_us,Us focal supplier,7,311.0,entries,eligible AND supplier_location = us
+supplier_non_us,Non-Us focal supplier,10,311.0,entries,eligible AND supplier_location = non-us
+supplier_mixed,Mixed focal supplier,8,311.0,entries,eligible AND supplier_location = mixed
+supplier_unverified,Unverified focal supplier,248,311.0,entries,eligible AND supplier_location = unverified
+supplier_unnamed,Unnamed focal supplier,38,311.0,entries,eligible AND supplier_location = unnamed
+reason_feature,Feature,43,102.0,entries,disposition = hesitation AND primary_reason = feature
+reason_price,Price,21,102.0,entries,disposition = hesitation AND primary_reason = price
+reason_technical,Technical,12,102.0,entries,disposition = hesitation AND primary_reason = technical
+reason_legal,Legal,5,102.0,entries,disposition = hesitation AND primary_reason = legal
+reason_data,Data,9,102.0,entries,disposition = hesitation AND primary_reason = data
+reason_procurement,Procurement,7,102.0,entries,disposition = hesitation AND primary_reason = procurement
+reason_billing,Billing,2,102.0,entries,disposition = hesitation AND primary_reason = billing
+reason_support,Support,0,102.0,entries,disposition = hesitation AND primary_reason = support
+reason_trust,Trust,1,102.0,entries,disposition = hesitation AND primary_reason = trust
+reason_other,Other,1,102.0,entries,disposition = hesitation AND primary_reason = other
+reason_unclear,Unclear,1,102.0,entries,disposition = hesitation AND primary_reason = unclear
+strict_target,Strict target,4,102.0,entries,disposition = hesitation AND analysis_group = strict target
+reverse_direction,Reverse direction,2,102.0,entries,disposition = hesitation AND analysis_group = reverse direction
+geographic_comparator_or_unresolved_direction,Geographic comparator or unresolved direction,8,102.0,entries,disposition = hesitation AND analysis_group = geographic comparator or unresolved direction
+non_geographic_hesitation,Non-geographic hesitation,85,102.0,entries,disposition = hesitation AND analysis_group = non-geographic hesitation
+hes_geo_yes,Yes,14,102.0,entries,disposition = hesitation AND geography_affected_decision = yes
+hes_geo_no,No,85,102.0,entries,disposition = hesitation AND geography_affected_decision = no
+hes_geo_unclear,Unclear,3,102.0,entries,disposition = hesitation AND geography_affected_decision = unclear
+review_rows,Standalone review rows,605,1355.0,entries,source_type = standalone review
+review_eligible,Standalone reviews in the buyer sample,172,311.0,entries,eligible AND source_type = standalone review
