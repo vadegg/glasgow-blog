@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 121" role="img" aria-labelledby="tools-title tools-desc">
+<title id="tools-title">How small-business AI users access tools</title>
+<desc id="tools-desc">Standalone chatbots: 86%; AI inside existing software: 54%; AI coding tools: 19%</desc>
+<g font-family="Wix Madefor Display, Arial, sans-serif" font-size="15" fill="#17181f">
+<text x="0" y="26">Standalone chatbots</text>
+<rect x="273" y="8" width="394" height="25" rx="3" fill="#e1ecfd"/>
+<rect x="273" y="8" width="338.84" height="25" rx="3" fill="#003edd" stroke="#003edd" stroke-width="1"/>
+<text x="621.84" y="26" font-size="16" font-weight="600">86%</text>
+<text x="0" y="63">AI inside existing software</text>
+<rect x="273" y="45" width="394" height="25" rx="3" fill="#e1ecfd"/>
+<rect x="273" y="45" width="212.76" height="25" rx="3" fill="#003edd" stroke="#003edd" stroke-width="1"/>
+<text x="495.76" y="63" font-size="16" font-weight="600">54%</text>
+<text x="0" y="100">AI coding tools</text>
+<rect x="273" y="82" width="394" height="25" rx="3" fill="#e1ecfd"/>
+<rect x="273" y="82" width="74.86" height="25" rx="3" fill="#003edd" stroke="#003edd" stroke-width="1"/>
+<text x="357.86" y="100" font-size="16" font-weight="600">19%</text>
+</g>
+</svg>

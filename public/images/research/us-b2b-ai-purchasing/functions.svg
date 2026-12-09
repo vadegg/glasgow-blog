@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 121" role="img" aria-labelledby="functions-title functions-desc">
+<title id="functions-title">Business functions using AI</title>
+<desc id="functions-desc">Sales and marketing: 52%; Strategy and business development: 45%; Information technology: 41%</desc>
+<g font-family="Wix Madefor Display, Arial, sans-serif" font-size="15" fill="#17181f">
+<text x="0" y="26">Sales and marketing</text>
+<rect x="273" y="8" width="394" height="25" rx="3" fill="#e1ecfd"/>
+<rect x="273" y="8" width="204.88" height="25" rx="3" fill="#003edd" stroke="#003edd" stroke-width="1"/>
+<text x="487.88" y="26" font-size="16" font-weight="600">52%</text>
+<text x="0" y="63">Strategy and business development</text>
+<rect x="273" y="45" width="394" height="25" rx="3" fill="#e1ecfd"/>
+<rect x="273" y="45" width="177.30" height="25" rx="3" fill="#003edd" stroke="#003edd" stroke-width="1"/>
+<text x="460.30" y="63" font-size="16" font-weight="600">45%</text>
+<text x="0" y="100">Information technology</text>
+<rect x="273" y="82" width="394" height="25" rx="3" fill="#e1ecfd"/>
+<rect x="273" y="82" width="161.54" height="25" rx="3" fill="#003edd" stroke="#003edd" stroke-width="1"/>
+<text x="444.54" y="100" font-size="16" font-weight="600">41%</text>
+</g>
+</svg>

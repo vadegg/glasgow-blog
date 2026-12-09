@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 84" role="img" aria-labelledby="spend-title spend-desc">
+<title id="spend-title">Broad AI spending per employee</title>
+<desc id="spend-desc">2025 · retrospective: $1,363; 2026 · expected: $2,043</desc>
+<g font-family="Wix Madefor Display, Arial, sans-serif" font-size="15" fill="#17181f">
+<text x="0" y="26">2025 · retrospective</text>
+<rect x="273" y="8" width="394" height="25" rx="3" fill="#e1ecfd"/>
+<rect x="273" y="8" width="223.76" height="25" rx="3" fill="#003edd" stroke="#003edd" stroke-width="1"/>
+<text x="506.76" y="26" font-size="16" font-weight="600">$1,363</text>
+<text x="0" y="63">2026 · expected</text>
+<rect x="273" y="45" width="394" height="25" rx="3" fill="#e1ecfd"/>
+<rect x="273" y="45" width="335.39" height="25" rx="3" fill="#cee5fa" stroke="#284d77" stroke-width="1"/>
+<text x="618.39" y="63" font-size="16" font-weight="600">$2,043</text>
+</g>
+</svg>
