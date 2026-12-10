@@ -1,0 +1,147 @@
+metric,breakdown,label,count,denominator
+sample_n,sample,Unique included ads,150,150.0
+employer_n,sample,Included employers,111,
+active_n,status,Active,150,150.0
+duplicate_n,screen,Merged alias ads,20,
+stage_seed,stage,Seed,5,150.0
+stage_series_a,stage,Series A,62,150.0
+stage_series_b,stage,Series B,83,150.0
+source_ashby,source,Ashby,122,150.0
+source_greenhouse,source,Greenhouse,19,150.0
+source_lever,source,Lever,8,150.0
+source_career_site,source,Career site,1,150.0
+role_pm,role,Product management,148,150.0
+role_researcher,role,Product/user research,2,150.0
+PROBLEM,theme,Customer problems and workflows,109,150.0
+PROBLEM_employers,theme_employers,Customer problems and workflows,90,111.0
+SEGMENT,theme,"Buyer, segment or use case",14,150.0
+SEGMENT_employers,theme_employers,"Buyer, segment or use case",13,111.0
+ROADMAP,theme,Evidence-led roadmap decisions,139,150.0
+ROADMAP_employers,theme_employers,Evidence-led roadmap decisions,108,111.0
+SOLUTION,theme,Solution testing and usability,62,150.0
+SOLUTION_employers,theme_employers,Solution testing and usability,54,111.0
+ADOPTION,theme,Adoption and retention,42,150.0
+ADOPTION_employers,theme_employers,Adoption and retention,36,111.0
+OUTCOME,theme,Outcome measurement,94,150.0
+OUTCOME_employers,theme_employers,Outcome measurement,70,111.0
+COMMERCIAL,theme,Commercial offer and positioning,18,150.0
+COMMERCIAL_employers,theme_employers,Commercial offer and positioning,17,111.0
+ZERO,theme_count,No evidenced theme,1,150.0
+ONE,theme_count,One evidenced theme,6,150.0
+MULTI,theme_count,Multiple evidenced themes,143,150.0
+ROADMAP_PROBLEM,overlap,Roadmap and customer problems,109,150.0
+ROADMAP_OUTCOME,overlap,Roadmap and outcome measurement,85,150.0
+ADOPTION_OUTCOME,overlap,Adoption and outcome measurement,36,150.0
+SOLUTION_OUTCOME,overlap,Solution testing and outcome measurement,49,150.0
+largest_employer_n,concentration,Largest employer ad count,5,150.0
+employer_akasa,employer,AKASA,2,150.0
+employer_amperos,employer,Amperos,1,150.0
+employer_ankar,employer,Ankar,1,150.0
+employer_archouse,employer,ArcHouse,1,150.0
+employer_avoca,employer,Avoca,1,150.0
+employer_baselayer,employer,Baselayer,1,150.0
+employer_ben,employer,Ben,1,150.0
+employer_bobyard,employer,Bobyard,2,150.0
+employer_brellium,employer,Brellium,1,150.0
+employer_broccoli ai,employer,Broccoli AI,2,150.0
+employer_bureau,employer,Bureau,4,150.0
+employer_calendly,employer,Calendly,2,150.0
+employer_campfire,employer,Campfire,1,150.0
+employer_carbonchain,employer,CarbonChain,1,150.0
+employer_charta health,employer,Charta Health,1,150.0
+employer_civilgrid,employer,CivilGrid,1,150.0
+employer_cogent security,employer,Cogent Security,2,150.0
+employer_collective,employer,Collective,1,150.0
+employer_confido,employer,Confido,1,150.0
+employer_convex,employer,Convex,1,150.0
+employer_dropzone ai,employer,Dropzone AI,1,150.0
+employer_dualentry,employer,DualEntry,5,150.0
+employer_dust,employer,Dust,1,150.0
+employer_engflow,employer,EngFlow,1,150.0
+employer_epsilon3,employer,Epsilon3,1,150.0
+employer_finny,employer,FINNY,1,150.0
+employer_faros ai,employer,Faros AI,1,150.0
+employer_flagler health,employer,Flagler Health,2,150.0
+employer_forma.ai,employer,Forma.ai,1,150.0
+employer_gamma,employer,Gamma,1,150.0
+employer_gigs,employer,Gigs,4,150.0
+employer_goodfit,employer,Goodfit,1,150.0
+employer_great question,employer,Great Question,1,150.0
+employer_harmonic security,employer,Harmonic Security,1,150.0
+employer_healthleap,employer,HealthLeap,1,150.0
+employer_healthie,employer,Healthie,1,150.0
+employer_hiddenlayer,employer,HiddenLayer,1,150.0
+employer_howgood,employer,HowGood,1,150.0
+employer_huskeys,employer,Huskeys,1,150.0
+employer_incode,employer,Incode,1,150.0
+employer_infisical,employer,Infisical,1,150.0
+employer_ivo,employer,Ivo,1,150.0
+employer_juicebox,employer,Juicebox,2,150.0
+employer_kastle,employer,Kastle,2,150.0
+employer_keenable,employer,Keenable,1,150.0
+employer_kernel,employer,Kernel,1,150.0
+employer_lancedb,employer,LanceDB,1,150.0
+employer_latent,employer,Latent,1,150.0
+employer_levelpath,employer,Levelpath,1,150.0
+employer_lighttable,employer,LightTable,1,150.0
+employer_lightfield,employer,Lightfield,1,150.0
+employer_lightyear,employer,Lightyear,1,150.0
+employer_localstack,employer,LocalStack,1,150.0
+employer_lorikeet,employer,Lorikeet,2,150.0
+employer_manifest os,employer,Manifest OS,1,150.0
+employer_merge,employer,Merge,1,150.0
+employer_meshy,employer,Meshy,1,150.0
+employer_metabase,employer,Metabase,1,150.0
+employer_middesk,employer,Middesk,1,150.0
+employer_mimica,employer,Mimica,2,150.0
+employer_nectar social,employer,Nectar Social,1,150.0
+employer_nevis,employer,Nevis,1,150.0
+employer_nitra,employer,Nitra,3,150.0
+employer_nooks,employer,Nooks,3,150.0
+employer_nuitée,employer,Nuitée,2,150.0
+employer_oneleet,employer,Oneleet,1,150.0
+employer_opal security,employer,Opal Security,1,150.0
+employer_openrouter,employer,OpenRouter,1,150.0
+employer_outset,employer,Outset,1,150.0
+employer_parallel domain,employer,Parallel Domain,1,150.0
+employer_permitflow,employer,PermitFlow,1,150.0
+employer_photoroom,employer,Photoroom,3,150.0
+employer_plenful,employer,Plenful,1,150.0
+employer_pylon,employer,Pylon,1,150.0
+employer_qualitate,employer,Qualitate,1,150.0
+employer_radixark,employer,RadixArk,1,150.0
+employer_rebar,employer,Rebar,1,150.0
+employer_rematiq,employer,Rematiq,2,150.0
+employer_rivia,employer,Rivia,1,150.0
+employer_runlayer,employer,Runlayer,2,150.0
+employer_sandstone,employer,Sandstone,1,150.0
+employer_scotch,employer,Scotch,1,150.0
+employer_searchable,employer,Searchable,2,150.0
+employer_simile,employer,Simile,1,150.0
+employer_simular,employer,Simular,1,150.0
+employer_sixfold,employer,Sixfold,2,150.0
+employer_source.ag,employer,Source.ag,1,150.0
+employer_spade,employer,Spade,2,150.0
+employer_spotdraft,employer,SpotDraft,1,150.0
+employer_stackai,employer,StackAI,1,150.0
+employer_superdial,employer,SuperDial,1,150.0
+employer_sweet security,employer,Sweet Security,1,150.0
+employer_tabs,employer,Tabs,1,150.0
+employer_tactiq,employer,Tactiq,1,150.0
+employer_thatch,employer,Thatch,1,150.0
+employer_traversal,employer,Traversal,1,150.0
+employer_tread,employer,Tread,1,150.0
+employer_typesafe ai,employer,TypeSafe AI,1,150.0
+employer_unframe,employer,Unframe,2,150.0
+employer_valdera,employer,Valdera,1,150.0
+employer_vapi,employer,Vapi,1,150.0
+employer_vendelux,employer,Vendelux,2,150.0
+employer_vesta,employer,Vesta,1,150.0
+employer_wirescreen,employer,WireScreen,1,150.0
+employer_within,employer,Within,1,150.0
+employer_workhelix,employer,Workhelix,1,150.0
+employer_xapien,employer,Xapien,1,150.0
+employer_yourco,employer,Yourco,1,150.0
+employer_depthfirst,employer,depthfirst,1,150.0
+employer_interface.ai,employer,interface.ai,3,150.0
+employer_voize,employer,voize,4,150.0
