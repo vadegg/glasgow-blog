@@ -122,11 +122,11 @@ Glasgow Research (2026). *Why do US buyers hesitate to buy from non-US B2B SaaS 
 
 Bring a recent US deal, the objection you heard and what the account ended up doing. We can help you plan what to test with buyers before you change pricing, product or US operations.
 
-[Book a 30-minute intro call](https://calendar.app.google/FWa29CzCQRmJePbe7) · [vadim@glasgow.works](mailto:vadim@glasgow.works)
+[Book a 30-minute intro call](https://glasgow.works/?utm_source=blog&utm_campaign=why-us-buyers-hesitate-over-non-us-saas#book-blog) · [vadim@glasgow.works](mailto:vadim@glasgow.works)
 
 ## Related research guides and services
 
-- [Research services for B2B SaaS](/services/)
+- [Market validation for B2B SaaS](https://glasgow.works/services/market-validation/)
 - [Validate a new B2B market with buyer interviews](/blog/b2b-market-entry-validation-buyer-interviews/)
 - [Run win-loss interviews for B2B SaaS](/blog/win-loss-interviews-b2b-saas/)
 - [Reconstruct a buying decision with a switch interview](/blog/switch-interview-technique/)

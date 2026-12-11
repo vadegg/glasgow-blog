@@ -143,7 +143,7 @@ Bring a European segment you’re considering and the AI workflow you want to se
 
 ## Related reading
 
-- [Glasgow Research services](/services/)
+- [Market validation for B2B SaaS](https://glasgow.works/services/market-validation/)
 - [What US B2B companies buy: the same question for the United States](/blog/us-b2b-ai-purchasing/)
 - [B2B market entry validation with buyer interviews](/blog/b2b-market-entry-validation-buyer-interviews/)
 - [Market research methods for different decisions](/blog/market-research-methods-which-method-fits-which-decision/)
@@ -167,7 +167,7 @@ Bring a European segment you’re considering and the AI workflow you want to se
 [aws]: https://pages.awscloud.com/rs/112-TZM-766/images/GC-400-GENAI_acc-inn-genai-EN.pdf?version=1
 [aws-us]: https://d1.awsstatic.com/psc-digital/2025/gc-400/acc-gains-genai/aws-study-generative-ai-adoption-index.pdf
 [aws-fr]: https://press.aboutamazon.com/fr/2025/7/lia-generative-en-tete-des-investissements-technologiques-des-entreprises-francaises-en-2025
-[booking]: https://calendar.app.google/FWa29CzCQRmJePbe7
+[booking]: https://glasgow.works/?utm_source=blog&utm_campaign=europe-b2b-ai-purchasing#book-blog
 
 <script type="application/ld+json">
 {

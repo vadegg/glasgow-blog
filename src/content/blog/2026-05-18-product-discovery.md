@@ -68,4 +68,4 @@ A useful discovery record contains the decision, current evidence, remaining unc
 <!-- gr:footer -->
 ---
 
-Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](/services/).
+Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](https://glasgow.works/services/).

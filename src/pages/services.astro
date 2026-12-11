@@ -4,7 +4,14 @@ import { ORGANIZATION, SITE } from '../data/site';
 
 const description =
   'Glasgow Research runs product, customer, and market research for B2B SaaS teams: interviews, JTBD, validation, and pricing work tied to real decisions.';
-const contactUrl = SITE.organizationUrl;
+const contactUrl = `${SITE.organizationUrl}/?utm_source=blog&utm_campaign=services#book-blog`;
+const servicesUrl = `${SITE.organizationUrl}/services/`;
+const servicePages = [
+  { title: 'Market validation', path: 'market-validation', body: 'Test demand before you enter the US or Europe.' },
+  { title: 'Jobs-to-Be-Done research', path: 'jtbd-research', body: 'Find out why customers switch to you, or away from you.' },
+  { title: 'Customer discovery', path: 'customer-discovery', body: 'Interviews that settle a product or market decision.' },
+  { title: 'Dedicated research team', path: 'research-team', body: '€4,500 a month, roughly the cost of one in-house researcher.' }
+];
 
 const jobs = [
   {
@@ -115,6 +122,18 @@ const structuredData = [
         </div>
 
         <div style="margin-top: 40px;">
+          <h2 style="margin: 0 0 18px;">Our services</h2>
+          <ul style="line-height: 1.8;">
+            {servicePages.map((page) => (
+              <li style="margin-bottom: 8px;">
+                <a href={`${servicesUrl}${page.path}/`}>{page.title}</a> — {page.body}
+              </li>
+            ))}
+          </ul>
+          <p><a href={servicesUrl}>All services on glasgow.works →</a></p>
+        </div>
+
+        <div style="margin-top: 40px;">
           <h2 style="margin: 0 0 18px;">How we work</h2>
           <ol style="line-height: 1.8;">
             {process.map((step) => <li style="margin-bottom: 8px;">{step}</li>)}
@@ -142,7 +161,7 @@ const structuredData = [
         </section>
 
         <p style="margin-top: 36px;">
-          <a class="button-link" href={contactUrl} rel="noopener" target="_blank">Get in touch</a>
+          <a class="button-link" href={contactUrl} rel="noopener">Book an intro call</a>
         </p>
       </div>
     </section>

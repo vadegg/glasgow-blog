@@ -79,4 +79,4 @@ Human observation and automated evaluation complement each other. A simulated us
 <!-- gr:footer -->
 ---
 
-Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](/services/).
+Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](https://glasgow.works/services/).

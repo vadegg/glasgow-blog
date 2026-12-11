@@ -1,6 +1,6 @@
 ---
-title: "How to Analyse Survey Data Qualitatively"
-description: "Analyse open-ended survey responses with a documented coding approach. Handle ambiguous answers, compare segments and report patterns with their limits."
+title: "How to Analyse Open-Ended Survey Responses in 4 Steps"
+description: "Code open-ended survey responses in four steps: clean the data, build a coding scheme, form themes, and link them to closed-question results."
 pubDate: 2026-07-18
 updatedDate: 2026-09-13T14:51:29Z
 readingTime: 12

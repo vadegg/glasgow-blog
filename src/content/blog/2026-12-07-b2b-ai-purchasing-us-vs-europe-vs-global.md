@@ -111,13 +111,13 @@ Glasgow Research (2026). *US vs Europe vs global: how B2B AI purchasing compares
 
 ## Book a 30-minute intro call
 
-Selling AI into the US or Europe? Bring the segment and the workflow, and we can discuss which buyers to interview and what a recent purchase would tell you. [Book a 30-minute intro call](https://calendar.app.google/FWa29CzCQRmJePbe7) or email [vadim@glasgow.works](mailto:vadim@glasgow.works).
+Selling AI into the US or Europe? Bring the segment and the workflow, and we can discuss which buyers to interview and what a recent purchase would tell you. [Book a 30-minute intro call](https://glasgow.works/?utm_source=blog&utm_campaign=b2b-ai-purchasing-us-vs-europe-vs-global#book-blog) or email [vadim@glasgow.works](mailto:vadim@glasgow.works).
 
 ## Related reading
 
 - [What AI products and services do US B2B companies buy?](/blog/us-b2b-ai-purchasing/)
 - [What AI products and services do European B2B firms buy?](/blog/europe-b2b-ai-purchasing/)
-- [Glasgow Research services](/services/)
+- [Market validation for B2B SaaS](https://glasgow.works/services/market-validation/)
 - [B2B market entry validation with buyer interviews](/blog/b2b-market-entry-validation-buyer-interviews/)
 
 <script type="application/ld+json">

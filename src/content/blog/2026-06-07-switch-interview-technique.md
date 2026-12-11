@@ -1,6 +1,6 @@
 ---
-title: "Switch Interview Technique: A Step-by-Step Guide"
-description: "Use a switch interview to reconstruct a recent product change. Explore the timeline, alternatives, anxieties and circumstances behind the buying decision."
+title: "Switch Interview Technique: JTBD Questions and Five Stages"
+description: "Run a switch interview step by step: the four forces of progress, a five-stage timeline, sample questions and probes, and how many interviews you need."
 pubDate: 2026-06-07
 updatedDate: 2026-09-13T14:51:29Z
 readingTime: 13

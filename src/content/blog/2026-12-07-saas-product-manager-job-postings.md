@@ -107,11 +107,11 @@ Glasgow Research (2026). *What do seed–Series B SaaS companies hire product ma
 
 ## Book a 30-minute intro call
 
-Have a decision to make before you hire? [Book a 30-minute intro call](https://calendar.app.google/FWa29CzCQRmJePbe7) or email [vadim@glasgow.works](mailto:vadim@glasgow.works).
+Have a decision to make before you hire? [Book a 30-minute intro call](https://glasgow.works/?utm_source=blog&utm_campaign=saas-product-manager-job-postings#book-blog) or email [vadim@glasgow.works](mailto:vadim@glasgow.works).
 
 ## Related reading
 
-- [Research services for B2B SaaS teams](/services/)
+- [Customer discovery research for B2B SaaS teams](https://glasgow.works/services/customer-discovery/)
 - [How many interviews do you need to validate a market?](/blog/how-many-interviews-validate-market/)
 - [Product discovery and testing assumptions](/blog/product-discovery/)
 - [Jobs-to-be-Done interviews for B2B SaaS](/blog/jtbd-interviews-b2b-saas/)

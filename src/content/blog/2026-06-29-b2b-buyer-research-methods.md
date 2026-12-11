@@ -90,4 +90,4 @@ Use [journey mapping](/blog/b2b-customer-journey-mapping-research/) to show the 
 <!-- gr:footer -->
 ---
 
-Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](/services/).
+Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](https://glasgow.works/services/).

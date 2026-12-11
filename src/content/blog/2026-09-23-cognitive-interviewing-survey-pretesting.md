@@ -1,6 +1,6 @@
 ---
-title: "Cognitive Interviewing for Survey Pretesting: Guide"
-description: "Learn how to pretest survey questions with cognitive interviews, targeted probes and a practical issue log before launch."
+title: "Cognitive Interviewing for Survey Pretesting: Probes + Log"
+description: "Pretest survey questions with cognitive interviews: write targeted probes, run sessions without leading, and use an issue log to decide what to change."
 pubDate: 2026-09-23
 updatedDate: 2026-09-23
 readingTime: 8
@@ -150,4 +150,4 @@ No. Cognitive interviewing diagnoses how respondents process draft questions. A 
 <!-- gr:footer -->
 ---
 
-**About Glasgow Research** — Glasgow Research helps B2B SaaS teams turn customer and market research into product decisions. [Work with us](https://blog.glasgow.works/services/).
+**About Glasgow Research** — Glasgow Research helps B2B SaaS teams turn customer and market research into product decisions. [Work with us](https://glasgow.works/services/).

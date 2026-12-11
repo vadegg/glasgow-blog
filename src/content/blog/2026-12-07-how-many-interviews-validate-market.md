@@ -139,7 +139,7 @@ Glasgow Research (2026). *How many interviews do you need to validate a market?*
 
 ## Plan your market validation study
 
-[Book a 30-minute intro call](https://calendar.app.google/FWa29CzCQRmJePbe7)
+[Book a 30-minute intro call](https://glasgow.works/?utm_source=blog&utm_campaign=how-many-interviews-validate-market#book-blog)
 
 Questions about the study? [vadim@glasgow.works](mailto:vadim@glasgow.works).
 
@@ -147,7 +147,7 @@ Questions about the study? [vadim@glasgow.works](mailto:vadim@glasgow.works).
 
 - [Data saturation vs information power: how to set a qualitative sample size](/blog/data-saturation-vs-information-power/)
 - [B2B market entry validation with buyer interviews](/blog/b2b-market-entry-validation-buyer-interviews/)
-- [Research services for B2B SaaS teams](/services/)
+- [Market validation research for B2B SaaS teams](https://glasgow.works/services/market-validation/)
 - [Concept testing](/blog/concept-testing/)
 - [Recruiting B2B interview participants](/blog/recruiting-b2b-interview-participants/)
 

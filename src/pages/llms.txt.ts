@@ -22,6 +22,15 @@ export const GET: APIRoute = async () => {
 - Blog: ${SITE.url}/blog/
 - About: ${SITE.url}/about/
 
+## Services
+
+- [Services overview](https://glasgow.works/services/): Customer and market research for B2B SaaS teams.
+- [Market validation](https://glasgow.works/services/market-validation/): Test demand before entering the US or Europe.
+- [Jobs-to-Be-Done research](https://glasgow.works/services/jtbd-research/): JTBD interviews for B2B SaaS.
+- [Customer discovery](https://glasgow.works/services/customer-discovery/): Interviews for product and market decisions.
+- [Dedicated research team](https://glasgow.works/services/research-team/): EUR 4,500 per month.
+- [Book a 30-minute intro call](https://glasgow.works/?utm_source=blog-llms-txt#book): Opens the booking calendar on glasgow.works.
+
 ## Articles
 
 ${articles}

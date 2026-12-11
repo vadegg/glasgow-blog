@@ -90,4 +90,4 @@ Maintain a reusable panel only with an appropriate basis for future contact. The
 <!-- gr:footer -->
 ---
 
-**About Glasgow Research** — We help B2B teams turn customer research into product decisions. [Work with us](/services/).
+**About Glasgow Research** — We help B2B teams turn customer research into product decisions. [Work with us](https://glasgow.works/services/).

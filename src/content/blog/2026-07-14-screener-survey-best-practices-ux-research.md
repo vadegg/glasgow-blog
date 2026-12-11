@@ -78,4 +78,4 @@ For specialist audiences, see [recruiting B2B participants](/blog/recruiting-b2b
 <!-- gr:footer -->
 ---
 
-Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](/services/).
+Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](https://glasgow.works/services/).

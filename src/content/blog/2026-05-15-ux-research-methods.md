@@ -69,4 +69,4 @@ For a survey focused on which activities matter most to an audience, see [top ta
 <!-- gr:footer -->
 ---
 
-Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](/services/).
+Glasgow Research helps B2B SaaS teams turn research into product decisions. [Discuss your study](https://glasgow.works/services/).

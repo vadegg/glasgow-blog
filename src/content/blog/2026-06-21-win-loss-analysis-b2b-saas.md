@@ -1,6 +1,6 @@
 ---
-title: "Win-Loss Analysis for B2B SaaS: A Practical Guide"
-description: "Learn how to design and run a win-loss analysis program for B2B SaaS — from recruiting interviewees to turning competitive insights into positioning decisions."
+title: "B2B SaaS Win-Loss Analysis: Best Practices & Interviews"
+description: "Win-loss analysis best practices for B2B SaaS: scope, sample and cadence, a win-loss interview question framework, and routing insights to the right teams."
 pubDate: 2026-06-21
 updatedDate: 2026-09-13T14:51:29Z
 readingTime: 11

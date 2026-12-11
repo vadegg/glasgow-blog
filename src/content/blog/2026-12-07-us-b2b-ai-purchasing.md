@@ -132,11 +132,11 @@ Glasgow Research (2026). *What AI products and services do US B2B companies buy?
 
 ## Talk to Glasgow Research
 
-[Book a 30-minute intro call](https://calendar.app.google/FWa29CzCQRmJePbe7) or email [vadim@glasgow.works](mailto:vadim@glasgow.works).
+[Book a 30-minute intro call](https://glasgow.works/?utm_source=blog&utm_campaign=us-b2b-ai-purchasing#book-blog) or email [vadim@glasgow.works](mailto:vadim@glasgow.works).
 
 ## Related reading
 
-Explore [Glasgow Research services](/services/) for customer discovery and market validation, and read how [European buyers](/blog/europe-b2b-ai-purchasing/) and the [US, Europe and global samples compare](/blog/b2b-ai-purchasing-us-vs-europe-vs-global/).
+Explore [Glasgow Research services](https://glasgow.works/services/) for [customer discovery](https://glasgow.works/services/customer-discovery/) and [market validation](https://glasgow.works/services/market-validation/), and read how [European buyers](/blog/europe-b2b-ai-purchasing/) and the [US, Europe and global samples compare](/blog/b2b-ai-purchasing-us-vs-europe-vs-global/).
 
 - [B2B market entry validation with buyer interviews](/blog/b2b-market-entry-validation-buyer-interviews/)
 - [Win-loss interviews for B2B SaaS](/blog/win-loss-interviews-b2b-saas/)
